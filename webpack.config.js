@@ -7,7 +7,7 @@ const filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(filename);
 
 export default {
-  mode: 'development',
+  mode: 'production',
   target: 'web',
   entry: './src/index.js',
   output: {
@@ -40,15 +40,16 @@ export default {
         use:['style-loader', 'css-loader']
       },
       {
-        test: /\.png$/,
+        test: /\.(png|svg|jpg|jpeg|gif)$/i,
         type: 'asset/resource'
       }
     ]
   },
   plugins: [
     new HtmlWebpackPlugin({
-      template: './index.html',
-      filename: 'index.html'
+      template: path.resolve(__dirname, 'src/index.html'),
+      filename: 'index.html',
+      inject: 'body',
     })
   ]
 };

@@ -2337,7 +2337,7 @@ asn1js@^3.0.10, asn1js@^3.0.6:
     pvutils "^1.1.5"
     tslib "^2.8.1"
 
-babel-jest@30.4.1:
+babel-jest@30.4.1, babel-jest@^30.4.1:
   version "30.4.1"
   resolved "https://registry.yarnpkg.com/babel-jest/-/babel-jest-30.4.1.tgz#63cba904438bbe64c4cf0acdea87b0a45cb809fc"
   integrity sha512-fATAbM8piYxkiXQp3RBXmZHxZVNJZAVXXfyeyCN2Tida3+qJ8ea9UxhiJ2y4fLO90ZImKt6k9FlcH2+rLkJGhw==

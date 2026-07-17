@@ -1,15 +1,16 @@
 {
   "name": "credit-card-validator",
   "version": "1.0.0",
-  "main": "index.js",
   "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "webpack --mode production",
     "dev": "webpack serve --mode development --open",
-    "test": "jest"
+    "test": "jest",
+    "e2e": "jest --testPathPatterns=./e2e/"
   },
   "devDependencies": {
+    "babel-jest": "^30.4.1",
     "html-webpack-plugin": "^5.6.7",
     "puppeteer": "^25.3.0"
   },
