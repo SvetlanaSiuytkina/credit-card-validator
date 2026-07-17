@@ -1,6 +1,6 @@
 # Credit Card Validator
 
-[![CI Status](https://github.com/SvetlanaSiuytkina/credit-card-validator/actions/workflows/deploy.yml/badge.svg)](https://github.com/SvetlanaSiuytkina/credit-card-validator/actions)
+![CI](https://github.com/SvetlanaSiuytkina/credit-card-validator/actions/workflows/deploy.yml/badge.svg)
 
 [Ссылка на GitHub Pages](https://SvetlanaSiuytkina.github.io/credit-card-validator/)
 
