@@ -18,7 +18,7 @@ export default {
   },
   devServer: {
     static: {
-      directory: path.resolve(__dirname, 'dist'),
+      directory: path.resolve(__dirname, 'dist'), 
     },
     port: 8080,
     open: true,
