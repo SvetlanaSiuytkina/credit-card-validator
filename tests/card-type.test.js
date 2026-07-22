@@ -1,4 +1,5 @@
 import { getCartType } from '../src/card-type.js';
+import { expect, test } from 'vitest';
 
 test('identifies Visa by the 4 prefix', () => {
   expect(getCartType('4111111111111111')).toBe('Visa');

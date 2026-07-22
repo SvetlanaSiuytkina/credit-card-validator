@@ -7,13 +7,12 @@ const filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(filename);
 
 export default {
-  mode: 'production',
+  mode: 'development',
   target: 'web',
   entry: './src/index.js',
   output: {
     filename: 'bundle.js',
     path: path.resolve(__dirname, 'dist'),
-    publicPath: '/credit-card-validator/',
     assetModuleFilename: 'images/[hash][ext][query]'
   },
   devServer: {
@@ -50,6 +49,7 @@ export default {
       template: path.resolve(__dirname, 'src/index.html'),
       filename: 'index.html',
       inject: 'body',
+      scriptLoading: 'module',
     })
   ]
 };

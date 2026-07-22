@@ -1,4 +1,5 @@
 import { validateCardNumber } from '../src/validator.js';
+import { expect, test } from 'vitest';
 
 test('validates the Visa number', () => {
   expect(validateCardNumber('4111111111111111')).toBe(true);
